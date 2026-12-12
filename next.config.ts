@@ -1,9 +1,8 @@
 import type {NextConfig} from 'next';
 
 const nextConfig: NextConfig = {
-  /* config options here */
   output: 'export',
-  basePath: '/studio-success',
+  basePath: '/studia_success_with_app',
   typescript: {
     ignoreBuildErrors: true,
   },

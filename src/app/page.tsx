@@ -1,5 +1,5 @@
 'use client';
- 
+
 import {
   CheckCircle,
   AlertTriangle,
@@ -102,7 +102,7 @@ const COURSE_LESSONS: LessonItem[] = [
   },
 ];
 
-const SOUNDS_APP_URL = "https://nikita318-creator.github.io/sounds_app_demo/";
+const SOUNDS_APP_URL = "https://nikita318-creator.github.io/sounds_app/";
 
 const GoogleDriveIcon = () => (
   <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" className="mr-2 h-5 w-5">
@@ -114,7 +114,7 @@ const GoogleDriveIcon = () => (
   </svg>
 );
 
-export default function AccessPage() {
+export default function AccessFullPage() {
   const { toast } = useToast();
   const linkToCopy = "https://uvarovn771-blip.github.io/studio-success/";
 
@@ -152,7 +152,7 @@ export default function AccessPage() {
               <CardTitle className="text-3xl font-headline tracking-tight">Доступ предоставлен</CardTitle>
             </div>
             <p className="text-muted-foreground pt-2">
-              Вам открыт доступ к материалам курса. Выберите удобную платформу или смотрите уроки прямо здесь — на этой странице:
+              Вам открыт полный доступ к материалам курса и приложению-помощнику. Выберите удобную платформу или смотрите уроки прямо здесь — на этой странице:
             </p>
           </CardHeader>
 
@@ -185,9 +185,9 @@ export default function AccessPage() {
               <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg border border-border/50">
                 <Smartphone className="h-6 w-6 text-primary mt-0.5 shrink-0" />
                 <div className="space-y-2">
-                  <h3 className="font-semibold text-foreground">Два удобных формата занятий</h3>
+                  <h3 className="font-semibold text-foreground">Полный доступ к приложению «Помощник»</h3>
                   <p className="text-sm text-muted-foreground">
-                    Занимайтесь так, как комфортнее вам и ребёнку. В курсе показана классическая методика с подручными материалами — понадобятся только альбомный лист А4 и карандаши. Кроме того, вы можете подключить мобильное приложение: в нём ребёнок сможет в игровой форме самостоятельно тренировать звуки. Выбирайте любой формат или совмещайте оба — ссылку на приложение оставляю здесь:
+                    Вот ваша ссылка на полную версию приложения-помощника — в нём весёлая обезьянка в игровой форме проводит ребёнка по всей программе курса. Малыш с интересом повторяет звуки и слова играя, а вам не нужно каждый раз уговаривать его заниматься:
                   </p>
                   <a
                     href={SOUNDS_APP_URL}
@@ -222,7 +222,7 @@ export default function AccessPage() {
                 <div>
                   <h3 className="font-semibold text-foreground">Сохраните вашу ссылку</h3>
                   <p className="text-sm text-muted-foreground">
-                    Рекомендуем скопировать и сохранить эту уникальную ссылку доступа в закладки или заметки. Она — ваш постоянный ключ к материалам курса.
+                    Рекомендуем скопировать и сохранить эту уникальную ссылку доступа в закладки или заметки. Она — ваш постоянный ключ к материалам курса и приложению.
                     <br />
                     <span className="font-mono text-accent/80 break-all">{linkToCopy}</span>
                   </p>
