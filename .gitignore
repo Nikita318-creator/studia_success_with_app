@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Dependencies & Next.js
+node_modules/
+.next/
+out/
+.env*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
